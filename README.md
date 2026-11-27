@@ -1,5 +1,8 @@
 # MenuFlow — plataforma integrada multi-perfil
 
+## Tela única de acesso e cadastro
+A tela inicial reúne três abas: **Entrar**, **Criar conta cliente** e **Cadastrar restaurante**. O cliente e o restaurante fazem seus cadastros no mesmo aplicativo; o cadastro do restaurante fica pendente até o suporte aprovar. O suporte entra com as credenciais configuradas na Render (não há cadastro público de suporte).
+
 ## O que está integrado
 - Um backend FastAPI atende os três perfis: `support`, `restaurant` e `client`.
 - Cadastro e login com senha armazenada em PBKDF2; sessões Bearer expiram em 7 dias.
