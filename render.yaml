@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: menuflow
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: MENUFLOW_SUPPORT_EMAIL
+        sync: false
+      - key: MENUFLOW_SUPPORT_PASSWORD
+        sync: false
